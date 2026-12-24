@@ -1,4 +1,5 @@
 FROM node:22.15.1
+FROM node:22.18.0
 WORKDIR /fabric
 
 # if package.json changes. Docker deploys auto-update
